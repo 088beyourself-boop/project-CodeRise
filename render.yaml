@@ -2,6 +2,7 @@ services:
   - type: web
     name: coderise-backend
     runtime: node
+    plan: free
     rootDir: backend
     buildCommand: npm ci --omit=dev
     startCommand: npm start
